@@ -13,7 +13,7 @@
 ### 1.1 Structural Boundary Discovery Matrix
 This matrix anchors the globally unique root coordinates of the identity directory and the targeted asset deployment environment.
 
-| Labeled Resource Reference | System Variable Name | Extracted Deployment Value | Portal Sourcing Location |
+| Labeled Resource Reference | System Variable Name | Extracted Deployment Value | Portal Sourcing Location | 
 | :--- | :--- | :--- | :--- |
 | **Resource A (Source Identity Center)** | Tenant ID | `[___________________________]` | Microsoft Entra ID Admin Center ➔ Overview ➔ Directory (tenant) ID |
 | **Resource B (Target Asset Environment)** | Subscription ID | `[___________________________]` | Azure Portal ➔ Subscriptions ➔ [Active Subscription ID] |
